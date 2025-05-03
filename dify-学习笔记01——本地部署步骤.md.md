@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>以下是该英文部署指南的中文翻译（<strong>本地源码启动 Dify</strong>）：</p>
+<!--StartFragment--><html><head></head><body><p>（<strong>本地源码启动 Dify</strong>）：</p>
 <hr>
 <h3>🧰 准备工作</h3>
 <h4>✅ 安装 Docker 和 Docker Compose</h4>
@@ -253,5 +253,3 @@ http://127.0.0.1:3000
 即可使用完整功能。干杯！🍻
 
 ---
-
-你要我给你做一个“一键部署脚本”或者更简单的中文步骤总结吗？
